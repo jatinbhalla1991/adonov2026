@@ -1,0 +1,18 @@
+28th nov 
+git assignment 
+
+Scenario
+You are a DevOps engineer working on an application hosted in Azure DevOps Repos. A developer has created a feature branch and committed configuration changes. Meanwhile, another team member has updated the main branch, resulting in conflicting changes.
+
+During synchronization, the developer encounters a merge conflict and accidentally loses a commit while attempting to clean up the Git history.
+Assignment Tasks
+1. Clone the repository from Azure DevOps and configure Git identity.
+2. Create a feature branch named feature/app-config-update.
+3. Modify the application configuration file and commit the changes.
+4. Push the feature branch to Azure DevOps.
+5. Simulate a conflicting change on the main branch.
+6. Fetch the latest remote changes and rebase your feature branch against main.
+7. Resolve the merge conflict without losing changes from either branch.
+8. Accidentally remove the latest commit using git reset --hard and recover it using git reflog.
+9. Push the recovered and rebased branch safely to Azure DevOps.
+10. Create a Pull Request from your feature branch to main, assign a reviewer, and complete the PR after review.
