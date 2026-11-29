@@ -16,3 +16,10 @@ Assignment Tasks
 8. Accidentally remove the latest commit using git reset --hard and recover it using git reflog.
 9. Push the recovered and rebased branch safely to Azure DevOps.
 10. Create a Pull Request from your feature branch to main, assign a reviewer, and complete the PR after review.
+
+29th nov
+azure devops pipelines
+task1: setup a self hosted agent
+task2: create a simple dummy pipeline for printing values and use library/variables in the pipeline
+task3: create a classic pipeline for java code and build a jar package and publish it in pipeline artifacts
+task4: try to trigger your pipeline when you are raising a pull request between the branches
