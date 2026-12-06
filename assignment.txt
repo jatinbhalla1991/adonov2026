@@ -23,3 +23,33 @@ task1: setup a self hosted agent
 task2: create a simple dummy pipeline for printing values and use library/variables in the pipeline
 task3: create a classic pipeline for java code and build a jar package and publish it in pipeline artifacts
 task4: try to trigger your pipeline when you are raising a pull request between the branches
+
+6th dec
+
+Objective: Build a multi-stage YAML pipeline that connects Azure DevOps to Azure and automates infrastructure provisioning.
+
+Assignment Requirements
+1. Service Connection
+- Create an Azure Resource Manager Service Connection.
+- Configure the required authentication and permissions.
+2. YAML Pipeline
+
+Create a multi-stage pipeline with the following stages:
+
+Stage	Requirements
+Stage 1 – Validate	Validate input parameters such as Resource Group name and Azure region.
+Stage 2 – Provision	Use Azure PowerShell to create an Azure Resource Group and Storage Account.
+Stage 3 – Verify	Check whether the Resource Group and Storage Account exist.
+
+3. Pipeline Requirements
+- Configure pipeline execution on the main branch.
+- Use YAML variables and parameters.
+- Use the Azure Service Connection for authentication.
+- Configure stage dependencies.
+- Ensure subsequent stages run only when the previous stage succeeds.
+Expected Deliverables
+1. YAML pipeline file.
+2. Service Connection configuration screenshot.
+3. Successful execution screenshot showing all three stages.
+4. Azure Portal screenshot showing created resources.
+Bonus Challenge: Add a condition to skip the Provision stage when a pipeline parameter deployInfrastructure is set to false.
